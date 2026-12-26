@@ -1,15 +1,15 @@
-# AetherOS releases
+# Moonwake updates
 
-AetherOS is a Debian 13 desktop. This repository holds its update releases only; the source is kept elsewhere.
+[Moonwake](https://lucian-adrian.github.io/moonwake/) (formerly AetherOS) is a Debian 13 desktop. To install it, use the [install page](https://lucian-adrian.github.io/moonwake/install/). This repository holds its update releases only; the source is kept elsewhere.
 
-Installed AetherOS systems read the newest release here once a week (`devos-update`). Each release has:
+Installed systems read the newest release here once a week (`devos-update`). Each release has:
 
 - `manifest.json`: version, release notes and the SHA-256 of each file
 - `manifest.json.sig`: ed25519 signature of the manifest; the system checks it with the public key it was installed with and refuses an update that does not match
 - `kit-VERSION.tar.gz`: the desktop files
 - `nox-VERSION`: the desktop shell binary (x86-64-v2)
 
-Nothing here needs to be downloaded by hand. On an installed system:
+These files are for systems that are already installed. There:
 
 ```sh
 devos-update status     # installed version and the newest release
